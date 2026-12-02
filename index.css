@@ -105,3 +105,47 @@ body {
     object-fit: cover;
     object-position: center;
 }
+
+/* INTRODUCTION */
+
+.small-title {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+.intro h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+.intro h1 span {
+    color: var(--red);
+}
+.description {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 350px;
+    margin: 22px 0 28px;
+}
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+.btn:hover {
+    background: var(--red-hover);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(230, 57, 70, 0.35);
+}
