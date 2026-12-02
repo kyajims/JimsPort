@@ -25,4 +25,14 @@ body {
     color: var(--white);
     font-family: 'Inter', sans-serif;
 }
+/* NAVIGATION */
 
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    height: 90px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
