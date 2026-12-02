@@ -1,11 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header class="navbar">
+        <a href="#home" class="logo">R<span>.</span></a>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+
+            <div class="intro">
+                <p class="small-title">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hi, I'm<br>
+                    <span>James Lagamayo</span>
+                </h1>
+
+                <p class="description">
+                    A student, creative thinker, and aspiring Network Engineer
+                    passionate about technology and creating digital experiences.
+                </p>
+
+                <a href="#about" class="btn">Explore More</a>
+            </div>
+
+            <div class="profile">
+                <div class="image-circle">
+                    <img src="images/profile.jpg" alt="My Profile Picture">
+                </div>
+            </div>
+
+            <div class="about-preview" id="about">
+                <p class="small-title">ABOUT ME</p>
+
+                <h2>Get to know me.</h2>
+
+                <p>
+                    I am a student who enjoys learning new things,
+                    exploring technology, and developing my skills
+                    in Network Engineering and programming.
+                </p>
+
+                <a href="#portfolio" class="btn">View Projects</a>
+            </div>
+
+        </section>
+
+        <section class="portfolio-section" id="portfolio">
+            <p class="small-title">MY WORK</p>
+            <h2>My Projects</h2>
+            <p>Here are some of the projects and activities I have worked on.</p>
+
+            <div class="project-container">
+                <div class="project-card">
+                    <h3>Project 01</h3>
+                    <p>My first website project.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project 02</h3>
+                    <p>My programming activities.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project 03</h3>
+                    <p>My other school projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <p class="small-title">GET IN TOUCH</p>
+            <h2>Let's Connect!</h2>
+            <p>Thank you for visiting my portfolio.</p>
+            <a href="mailto:your@email.com" class="btn">Contact Me</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
 </body>
 </html>
