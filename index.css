@@ -149,3 +149,19 @@ body {
     transform: translateY(-4px);
     box-shadow: 0 8px 25px rgba(230, 57, 70, 0.35);
 }
+
+/* ABOUT PREVIEW */
+
+.about-preview {
+    padding: 15px;
+}
+.about-preview h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+.about-preview p:not(.small-title) {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
