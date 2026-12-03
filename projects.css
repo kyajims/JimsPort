@@ -65,3 +65,33 @@ body {
     color: white;
     box-shadow: 0 5px 20px rgba(230, 57, 70, 0.3);
 }
+/* PROJECTS PAGE */
+
+#projects-page {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 650px;
+    margin: auto;
+    padding: 70px 0 100px;
+    text-align: center;
+}
+
+#projects-page h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    margin-bottom: 20px;
+    letter-spacing: -1.5px;
+}
+
+#projects-page h2 span {
+    color: var(--red);
+}
+
+.projects-description {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 auto 55px;
+}
+
