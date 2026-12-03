@@ -134,4 +134,47 @@ body {
 .project-card:hover img {
     transform: scale(1.05);
 }
+/* PROJECT NUMBER */
+
+.project-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--red);
+    color: var(--white);
+    padding: 9px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 800;
+    z-index: 2;
+}
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    padding: 25px;
+}
+
+.project-category {
+    display: inline-block;
+    color: var(--red);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.project-info h3 {
+    color: var(--white);
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.project-info p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
 
