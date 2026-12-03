@@ -156,3 +156,40 @@ body {
     max-width: 800px;
     margin: auto;
 }
+/* INTERESTS SECTION */
+
+.interests-section{
+    width:90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 0%;
+    text-align: center;
+}
+.section-description{
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 40px;
+    line-height: 1.9;
+}
+.interests-container{
+
+    display: grid;
+    grid-template-columns: repeat (4 , 1fr);
+    gap: 20px;
+}
+.interest-card {
+    background: var(--card);
+    padding: 35px 20px;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+.interest-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--red-hover);
+    box-shadow: 0 10px 30px rgba(230, 57, 70, 0.15);
+}
+.interest-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
