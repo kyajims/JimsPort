@@ -217,3 +217,39 @@ body {
     margin-bottom: 5px;
     justify-content: space-between;
 }
+.skill-info span {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--red);
+}
+/* GOALS SECTION */
+.goals-section {
+    padding: 100px 10%;
+    text-align: center;
+}
+.goals-container {
+    max-width: 750px;
+    margin: auto auto 35px;
+    text-align: left;
+}
+
+/* contact  */
+/* CONTACT */
+
+.contact-section {
+    background: var(--card);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-section p:not(.small-title) {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
