@@ -193,3 +193,27 @@ body {
     font-size: 38px;
     margin-bottom: 20px;
 }
+.interest-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--red);
+}
+ /* SKILLS SECTION */
+.skills-section {
+    background: var(--card);
+    padding: 100px 10%;
+    text-align: center;
+}
+.skills-container {
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+}
+.skill {
+    margin-bottom: 25px;
+}
+.skill-info {
+    display: flex;
+    margin-bottom: 5px;
+    justify-content: space-between;
+}
