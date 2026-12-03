@@ -1,0 +1,67 @@
+/* GENERAL STYLES */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --background: #080808;
+    --card: #121212;
+    --red: #e63946;
+    --red-hover: #ff5260;
+    --white: #ffffff;
+    --gray: #a5a5a5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+}
+
+/* NAVIGATION */
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar nav {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 5px;
+    border-radius: 30px 5px;
+    transition: 0.3s ease;
+}
+.logo {
+    color: var(--white);
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.logo span {
+    color: var(--red);
+}
+.navbar nav a:hover,
+.navbar nav a.active {
+    background: var(--red);
+    color: white;
+    box-shadow: 0 5px 20px rgba(230, 57, 70, 0.3);
+}
