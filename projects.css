@@ -1,5 +1,4 @@
 /* GENERAL STYLES */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
 :root {
     --background: #080808;
@@ -321,5 +320,26 @@ footer {
         font-size: 11px;
     }
 
+}
+/* EXTRA SMALL PHONES */
+
+@media (max-width: 360px) {
+
+    .navbar nav {
+        gap: 5px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    #projects-page h2 {
+        font-size: 28px;
+    }
+
+    .project-card img {
+        height: 190px;
+    }
 }
 
