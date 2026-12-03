@@ -21,3 +21,46 @@ body {
     color: var(--white);
     font-family: 'Inter', sans-serif;
 }
+/*navigation*/
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    height: 90px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 30px 5px;
+    transition: 0.3s ease;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    background: var(--red);
+    color: white;
+    box-shadow: 0 5px 20px rgba(230, 57, 70, 0.3);
+}
