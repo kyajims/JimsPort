@@ -224,3 +224,102 @@ footer {
     color: var(--gray);
     font-size: 13px;
 }
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        width: 92%;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    #projects-page {
+        padding: 60px 0 80px;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    /* NAVIGATION */
+
+    .navbar {
+        width: 92%;
+        height: auto;
+        padding: 20px 0;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    /* PROJECTS */
+
+    #projects-page {
+        width: 90%;
+        padding: 55px 0 70px;
+    }
+
+    #projects-page h2 {
+        font-size: 32px;
+    }
+
+    .projects-description {
+        font-size: 12px;
+        margin-bottom: 35px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .project-card img {
+        height: 220px;
+    }
+
+    .project-info {
+        padding: 22px;
+    }
+
+    .project-info h3 {
+        font-size: 19px;
+    }
+
+    .project-info p {
+        font-size: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 20px 10px;
+        font-size: 11px;
+    }
+
+}
+
