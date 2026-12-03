@@ -136,3 +136,23 @@ body {
     height: 100%;
     object-fit: cover;
 }
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 100px 10%;
+    text-align: center;
+    background: var(--card);
+}
+
+.about-section h2,
+.interests-section h2,
+.skills-section h2,
+.goals-section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
